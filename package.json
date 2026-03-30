@@ -1,0 +1,14 @@
+{
+  "name": "express-mongo-docker",
+  "version": "1.0.0",
+  "description": "Express app with MongoDB in Docker Compose",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
