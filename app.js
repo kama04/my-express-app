@@ -23,6 +23,9 @@ app.get("/", (req, res) => {
 app.get("/health", (req, res) => {
   res.json({ status: "ok" });
 });
+app.get("/db", (req, res) => {
+  res.send("Mongo connected");
+});
 
 app.listen(PORT, () => {
   console.log(`Server started on http://localhost:${PORT}`);
